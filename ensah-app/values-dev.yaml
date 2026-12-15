@@ -5,5 +5,5 @@ api:
   probePort: 8000
   image:
     repository: ghcr.io/bahijaloukil1/ensah-api
-    tag: "latest"
+    tag: "227cc0054f13fe2f898485c5681d6f22e0646951"
     pullPolicy: IfNotPresent
